@@ -1,0 +1,5 @@
+export const packages = [
+  { name: "Basic", price: "$49", subtitle: "An approachable place to start", description: "A sample package for general consultation and health information.", features: ["General consultation demonstration", "Basic checkup information", "Standard services overview", "Digital visit summary example"] },
+  { name: "Advanced", price: "$129", subtitle: "More focused guidance", description: "A sample package for specialist information and preventive care.", features: ["Specialist consultation information", "Diagnostic package examples", "Preventive care overview", "Follow-up conversation example"], featured: true },
+  { name: "Premium", price: "$249", subtitle: "A broader wellness overview", description: "A sample package bringing comprehensive wellness information together.", features: ["Comprehensive wellness overview", "Advanced checkup examples", "Specialist service overview", "Care coordination information"] },
+];

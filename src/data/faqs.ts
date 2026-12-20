@@ -1,0 +1,14 @@
+export const faqs = [
+  { category: "Appointments", question: "How do I request an appointment?", answer: "Use the appointment request form to choose a department, sample doctor, preferred date and time, then provide contact details. This template demo does not create a real booking." },
+  { category: "Appointments", question: "Can I change a preferred time?", answer: "Yes. In this demonstration you can restart the request wizard and select a different sample date or time before confirming." },
+  { category: "Appointments", question: "Will I receive a confirmation email?", answer: "No email is sent. Appointment requests are saved only in this browser as frontend demonstration data." },
+  { category: "Doctors", question: "Are the doctors shown real practitioners?", answer: "No. All doctor profiles and availability labels are fictional sample content for the Medix template." },
+  { category: "Doctors", question: "Can I filter doctors by specialty?", answer: "Yes. The doctor directory supports search, specialty, department and experience filters, along with sorting." },
+  { category: "Departments", question: "Which departments are included?", answer: "The sample directory includes cardiology, neurology, dermatology, pediatrics, orthopedics, dentistry, ophthalmology, gynecology, oncology, general medicine, physiotherapy and radiology." },
+  { category: "Medical services", question: "Are the services available for purchase?", answer: "No. Service descriptions are informational sample content and no real medical service is sold through this demo." },
+  { category: "Medical services", question: "Does this site provide medical advice?", answer: "No. Content is general educational information only. Please consult a qualified healthcare professional for personal guidance." },
+  { category: "Facilities", question: "Are the facility photos from a real hospital?", answer: "The images are illustrative photography and do not represent a specific hospital or actual facilities." },
+  { category: "Health packages", question: "Are package prices final?", answer: "No. Every package price is demonstration content that should be replaced and reviewed by the buyer." },
+  { category: "Contact", question: "Will the contact form send a message?", answer: "No. Submitting the form shows a local confirmation only; there is no backend or message delivery." },
+  { category: "Emergency", question: "What number should I call in an emergency?", answer: "Emergency numbers vary by location and are intentionally not invented here. Replace this section with the correct local emergency guidance before launch. If someone is in immediate danger, contact your local emergency service." },
+];

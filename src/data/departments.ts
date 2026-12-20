@@ -1,0 +1,16 @@
+export const departments = [
+  { name: "Cardiology", slug: "cardiology", icon: "HeartPulse", color: "#eaf3ff", image: "photo-1628348070889-cb656235b4eb", description: "Thoughtful heart and vascular care, from preventive conversations to advanced diagnostics.", focus: "Heart & vascular health" },
+  { name: "Neurology", slug: "neurology", icon: "Brain", color: "#f0edff", image: "photo-1559757175-0eb30cd8c063", description: "A collaborative approach to the brain, spine and nervous system.", focus: "Brain & nervous system" },
+  { name: "Dermatology", slug: "dermatology", icon: "Sparkles", color: "#fff1ed", image: "photo-1616394584738-fc6e612e71b9", description: "Skin health consultations in a calm, private and welcoming setting.", focus: "Skin & hair health" },
+  { name: "Pediatrics", slug: "pediatrics", icon: "Baby", color: "#fff6df", image: "photo-1471286174890-9c112ffca5b4", description: "Family-centred care for the changing needs of infants, children and teens.", focus: "Care for growing families" },
+  { name: "Orthopedics", slug: "orthopedics", icon: "Bone", color: "#e9f8f4", image: "photo-1576091160399-112ba8d25d1d", description: "Support for movement, joint health and musculoskeletal wellbeing.", focus: "Bones, joints & movement" },
+  { name: "Dentistry", slug: "dentistry", icon: "Smile", color: "#edf4ff", image: "photo-1606811971618-4486d14f3f99", description: "Comfort-led dental care, preventive visits and oral health education.", focus: "Oral health" },
+  { name: "Ophthalmology", slug: "ophthalmology", icon: "Eye", color: "#f6efff", image: "photo-1576091160550-2173dba999ef", description: "Vision assessments and eye health services for every stage of life.", focus: "Vision & eye health" },
+  { name: "Gynecology", slug: "gynecology", icon: "Flower2", color: "#fff0f4", image: "photo-1551601651-2a8555f1a136", description: "Respectful, confidential care centred on women's health and wellbeing.", focus: "Women's health" },
+  { name: "Oncology", slug: "oncology", icon: "Ribbon", color: "#eff5ff", image: "photo-1579684385127-1ef15d508118", description: "Coordinated support and clear information for people navigating cancer care.", focus: "Coordinated cancer care" },
+  { name: "General Medicine", slug: "general-medicine", icon: "Stethoscope", color: "#eaf8f5", image: "photo-1576091160399-112ba8d25d1d", description: "A trusted first point of contact for everyday health and preventive care.", focus: "Everyday health" },
+  { name: "Physiotherapy", slug: "physiotherapy", icon: "Activity", color: "#fff6e7", image: "photo-1571019613454-1cb2f99b2d8b", description: "Movement-focused sessions tailored to individual goals and abilities.", focus: "Movement & recovery" },
+  { name: "Radiology", slug: "radiology", icon: "ScanLine", color: "#eef4fb", image: "photo-1511174511562-5f7f18b874f8", description: "Diagnostic imaging services with a focus on clarity, comfort and communication.", focus: "Medical imaging" },
+];
+
+export type Department = (typeof departments)[number];
